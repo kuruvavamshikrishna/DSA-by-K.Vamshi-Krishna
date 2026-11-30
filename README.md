@@ -26,6 +26,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0078-subsets](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0078-subsets) |
 | [0152-maximum-product-subarray](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0167-two-sum-ii-input-array-is-sorted) |
+| [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
 | [0560-subarray-sum-equals-k](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0881-boats-to-save-people) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0110-balanced-binary-tree](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0110-balanced-binary-tree) |
+| [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0404-sum-of-left-leaves](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0543-diameter-of-binary-tree) |
@@ -145,6 +147,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Breadth-First Search
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
 | [0404-sum-of-left-leaves](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0617-merge-two-binary-trees) |
 ## Linked List
@@ -158,9 +161,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Matrix
 |  |
 | ------- |
+| [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1329-sort-the-matrix-diagonally) |
 ## Simulation
 |  |
 | ------- |
 | [3360-stone-removal-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3360-stone-removal-game) |
+## Union-Find
+|  |
+| ------- |
+| [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
 <!---LeetCode Topics End-->
