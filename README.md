@@ -15,6 +15,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## String
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0020-valid-parentheses](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0125-valid-palindrome) |
 ## Array
@@ -90,11 +91,13 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Hash Table
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0560-subarray-sum-equals-k](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0560-subarray-sum-equals-k) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 ## Sliding Window
 |  |
 | ------- |
+| [0003-longest-substring-without-repeating-characters](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0003-longest-substring-without-repeating-characters) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3364-minimum-positive-sum-subarray) |
 ## Prefix Sum
