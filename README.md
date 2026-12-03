@@ -69,6 +69,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0009-palindrome-number](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0009-palindrome-number) |
+| [0050-powx-n](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0050-powx-n) |
 | [3360-stone-removal-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3360-stone-removal-game) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3870-count-commas-in-range) |
@@ -160,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0206-reverse-linked-list) |
 ## Matrix
 |  |
