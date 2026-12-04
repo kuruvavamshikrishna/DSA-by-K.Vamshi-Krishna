@@ -12,8 +12,8 @@ public:
     }
 
     int primePalindrome(int n) {
-        // All even-length palindromes are divisible by 11
-        if (n <= 11 && 11 >= n) {
+       
+        if (n <= 11) {
             if (n <= 2) return 2;
             if (n <= 3) return 3;
             if (n <= 5) return 5;
