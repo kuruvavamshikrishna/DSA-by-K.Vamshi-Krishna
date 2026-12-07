@@ -28,6 +28,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0152-maximum-product-subarray](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0152-maximum-product-subarray) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
+| [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
 | [0560-subarray-sum-equals-k](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0611-valid-triangle-number) |
 | [0881-boats-to-save-people](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0881-boats-to-save-people) |
@@ -70,6 +71,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0009-palindrome-number](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0050-powx-n) |
+| [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
 | [0866-prime-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0866-prime-palindrome) |
 | [2413-smallest-even-multiple](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/2413-smallest-even-multiple) |
 | [3360-stone-removal-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3360-stone-removal-game) |
@@ -182,11 +184,25 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Number Theory
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
 | [0866-prime-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0866-prime-palindrome) |
 | [2413-smallest-even-multiple](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/2413-smallest-even-multiple) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Primality Test
 |  |
 | ------- |
+| [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
 | [0866-prime-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0866-prime-palindrome) |
+## Enumeration
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
+## Sieve Theory
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
 <!---LeetCode Topics End-->
