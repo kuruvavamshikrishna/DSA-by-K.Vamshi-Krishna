@@ -72,6 +72,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0050-powx-n) |
 | [0866-prime-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0866-prime-palindrome) |
 | [3360-stone-removal-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3360-stone-removal-game) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3658-gcd-of-odd-and-even-sums) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
 | [3870-count-commas-in-range](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3870-count-commas-in-range) |
 ## Backtracking
@@ -181,6 +182,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0866-prime-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0866-prime-palindrome) |
+| [3658-gcd-of-odd-and-even-sums](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Primality Test
 |  |
 | ------- |
