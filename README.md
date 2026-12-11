@@ -73,6 +73,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0050-powx-n) |
 | [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
+| [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
 | [0866-prime-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0866-prime-palindrome) |
 | [2413-smallest-even-multiple](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/2413-smallest-even-multiple) |
 | [3115-maximum-prime-difference](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3115-maximum-prime-difference) |
@@ -136,6 +137,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0110-balanced-binary-tree](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0110-balanced-binary-tree) |
 | [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0230-kth-smallest-element-in-a-bst) |
+| [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0617-merge-two-binary-trees) |
@@ -159,6 +161,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
+| [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0617-merge-two-binary-trees) |
 ## Linked List
@@ -209,4 +212,20 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
+## Bézout's Lemma
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
+## Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
+## Greatest Common Divisor
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
+## Extended Euclidean Algorithm
+|  |
+| ------- |
+| [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
 <!---LeetCode Topics End-->
