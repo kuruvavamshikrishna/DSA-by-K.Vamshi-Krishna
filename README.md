@@ -35,6 +35,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0977-squares-of-a-sorted-array](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0977-squares-of-a-sorted-array) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1329-sort-the-matrix-diagonally) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
+| [1992-find-all-groups-of-farmland](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1992-find-all-groups-of-farmland) |
 | [3115-maximum-prime-difference](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3115-maximum-prime-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -141,6 +142,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0617-merge-two-binary-trees) |
+| [1992-find-all-groups-of-farmland](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
 | ------- |
@@ -164,6 +166,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0617-merge-two-binary-trees) |
+| [1992-find-all-groups-of-farmland](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1992-find-all-groups-of-farmland) |
 ## Linked List
 |  |
 | ------- |
@@ -178,6 +181,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1329-sort-the-matrix-diagonally) |
+| [1992-find-all-groups-of-farmland](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1992-find-all-groups-of-farmland) |
 ## Simulation
 |  |
 | ------- |
