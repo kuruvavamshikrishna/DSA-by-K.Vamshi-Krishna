@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1329-sort-the-matrix-diagonally](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1329-sort-the-matrix-diagonally) |
 | [1658-minimum-operations-to-reduce-x-to-zero](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1658-minimum-operations-to-reduce-x-to-zero) |
 | [1992-find-all-groups-of-farmland](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1992-find-all-groups-of-farmland) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [3115-maximum-prime-difference](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3115-maximum-prime-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3364-minimum-positive-sum-subarray) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -78,6 +79,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
 | [0866-prime-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0866-prime-palindrome) |
 | [2413-smallest-even-multiple](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/2413-smallest-even-multiple) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [3115-maximum-prime-difference](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3115-maximum-prime-difference) |
 | [3360-stone-removal-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3360-stone-removal-game) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3658-gcd-of-odd-and-even-sums) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
 | [0866-prime-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0866-prime-palindrome) |
 | [2413-smallest-even-multiple](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/2413-smallest-even-multiple) |
+| [2447-number-of-subarrays-with-gcd-equal-to-k](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/2447-number-of-subarrays-with-gcd-equal-to-k) |
 | [3115-maximum-prime-difference](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3115-maximum-prime-difference) |
 | [3658-gcd-of-odd-and-even-sums](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3658-gcd-of-odd-and-even-sums) |
 ## Primality Test
