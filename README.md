@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0404-sum-of-left-leaves](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0404-sum-of-left-leaves) |
 | [0543-diameter-of-binary-tree](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0617-merge-two-binary-trees) |
+| [0785-is-graph-bipartite](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0785-is-graph-bipartite) |
 | [1992-find-all-groups-of-farmland](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1992-find-all-groups-of-farmland) |
 ## Binary Tree
 |  |
@@ -173,6 +174,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
 | [0404-sum-of-left-leaves](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0404-sum-of-left-leaves) |
 | [0617-merge-two-binary-trees](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0617-merge-two-binary-trees) |
+| [0785-is-graph-bipartite](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0785-is-graph-bipartite) |
 | [1992-find-all-groups-of-farmland](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1992-find-all-groups-of-farmland) |
 ## Linked List
 |  |
@@ -199,6 +201,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0130-surrounded-regions](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0130-surrounded-regions) |
 | [0200-number-of-islands](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0200-number-of-islands) |
+| [0785-is-graph-bipartite](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0785-is-graph-bipartite) |
 ## Number Theory
 |  |
 | ------- |
@@ -243,4 +246,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0365-water-and-jug-problem](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0365-water-and-jug-problem) |
+## Graph Theory
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0785-is-graph-bipartite) |
+## Graph Coloring
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0785-is-graph-bipartite) |
+## Bipartite Graph
+|  |
+| ------- |
+| [0785-is-graph-bipartite](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0785-is-graph-bipartite) |
 <!---LeetCode Topics End-->
