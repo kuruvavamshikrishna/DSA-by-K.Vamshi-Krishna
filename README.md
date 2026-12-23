@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0204-count-primes](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0204-count-primes) |
 | [0560-subarray-sum-equals-k](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0560-subarray-sum-equals-k) |
 | [0611-valid-triangle-number](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0611-valid-triangle-number) |
+| [0682-baseball-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0682-baseball-game) |
 | [0881-boats-to-save-people](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0881-boats-to-save-people) |
 | [0977-squares-of-a-sorted-array](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0977-squares-of-a-sorted-array) |
 | [1329-sort-the-matrix-diagonally](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1329-sort-the-matrix-diagonally) |
@@ -99,6 +100,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0020-valid-parentheses](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0020-valid-parentheses) |
+| [0682-baseball-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0682-baseball-game) |
 ## Bracket Sequences
 |  |
 | ------- |
@@ -195,6 +197,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0682-baseball-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0682-baseball-game) |
 | [3360-stone-removal-game](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/3360-stone-removal-game) |
 ## Union-Find
 |  |
