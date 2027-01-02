@@ -20,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0020-valid-parentheses](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0020-valid-parentheses) |
 | [0125-valid-palindrome](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0125-valid-palindrome) |
 | [0387-first-unique-character-in-a-string](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0387-first-unique-character-in-a-string) |
+| [0649-dota2-senate](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0649-dota2-senate) |
 | [1796-second-largest-digit-in-a-string](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/1796-second-largest-digit-in-a-string) |
 ## Array
 |  |
@@ -66,6 +67,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0011-container-with-most-water](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0011-container-with-most-water) |
 | [0611-valid-triangle-number](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0611-valid-triangle-number) |
+| [0649-dota2-senate](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0649-dota2-senate) |
 | [0881-boats-to-save-people](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0881-boats-to-save-people) |
 ## Quicksort
 |  |
@@ -271,6 +273,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0387-first-unique-character-in-a-string) |
+| [0649-dota2-senate](https://github.com/vamshikrishna1249/DSA-by-K.Vamshi-Krishna/tree/master/0649-dota2-senate) |
 ## Counting
 |  |
 | ------- |
